@@ -15,6 +15,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **TypeScript**
 - **Tailwind CSS v4** (configured via `@tailwindcss/postcss`)
 
+## Docs-First Rule
+
+IMPORTANT: Before generating any code, always check the `/docs` directory for relevant documentation files. Read the applicable docs first, then write code that follows the patterns and conventions described there.
+
+- /docs/ui.md
+
 ## Project Structure
 
 This is a fresh Next.js App Router project. Application code lives in `src/app/`:
