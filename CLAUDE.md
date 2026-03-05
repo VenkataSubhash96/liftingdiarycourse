@@ -20,6 +20,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 IMPORTANT: Before generating any code, always check the `/docs` directory for relevant documentation files. Read the applicable docs first, then write code that follows the patterns and conventions described there.
 
 - /docs/ui.md
+- /docs/data_fetching.md
 
 ## Project Structure
 
