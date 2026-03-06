@@ -3,6 +3,18 @@ import { workouts, workoutExercises, exercises, sets } from "@/db/schema";
 import { eq, and } from "drizzle-orm";
 import { auth } from "@clerk/nextjs/server";
 
+export async function createWorkout(data: { name: string; date: string }) {
+  const { userId } = await auth();
+  if (!userId) throw new Error("Unauthorized");
+
+  const [workout] = await db
+    .insert(workouts)
+    .values({ ...data, userId })
+    .returning({ id: workouts.id });
+
+  return workout;
+}
+
 export async function getWorkoutsByDate(date: string) {
   const { userId } = await auth();
   if (!userId) throw new Error("Unauthorized");

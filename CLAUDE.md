@@ -21,6 +21,8 @@ IMPORTANT: Before generating any code, always check the `/docs` directory for re
 
 - /docs/ui.md
 - /docs/data_fetching.md
+- /docs/auth.md
+- /docs/data_mutations.md
 
 ## Project Structure
 
