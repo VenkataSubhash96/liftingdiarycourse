@@ -23,6 +23,8 @@ IMPORTANT: Before generating any code, always check the `/docs` directory for re
 - /docs/data_fetching.md
 - /docs/auth.md
 - /docs/data_mutations.md
+- /docs/server-components.md
+- /docs/routing.md
 
 ## Project Structure
 
